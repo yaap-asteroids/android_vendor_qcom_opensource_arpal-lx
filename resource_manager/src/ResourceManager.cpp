@@ -100,7 +100,11 @@
 #endif
 
 #if defined(ADSP_SLEEP_MONITOR)
+#if __has_include(<misc/adsp_sleepmon.h>)
+#include <misc/adsp_sleepmon.h>
+#elif __has_include(<adsp_sleepmon.h>)
 #include <adsp_sleepmon.h>
+#endif
 #endif
 
 #if LINUX_ENABLED
