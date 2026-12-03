@@ -35,6 +35,7 @@
 #include "inc/pal_server_wrapper.h"
 #include "MetadataParser.h"
 #include <hwbinder/IPCThreadState.h>
+#include <mutex>
 
 #define MAX_CACHE_SIZE 64
 
